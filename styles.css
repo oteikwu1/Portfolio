@@ -830,7 +830,7 @@ input[type="email"]:focus {
     }
 
     .mobile-menu img {
-        width: 24px;
+        width: 20px;
     }
 
     .hero-image .desktop-hero {
@@ -839,6 +839,26 @@ input[type="email"]:focus {
 
     .mobile-hero {
         display: flex;
+    }
+
+    .mobile-menu-btn img {
+        width: 32px;
+    }
+
+    .close-icon {
+        font-size: 3px;
+    }
+
+    .close-btn img {
+        width: 32px;
+    }
+
+    .mobile-nav-links a{
+        font-size: 1.4em;
+    }
+
+    .mobile-nav-links li {
+       margin: 20px 0;
     }
 
     .hero-section {
