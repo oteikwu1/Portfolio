@@ -833,6 +833,11 @@ input[type="email"]:focus {
         width: 20px;
     }
 
+    .mobile-nav-links {
+        margin: 0;
+        padding: 0;
+    }
+
     .hero-image .desktop-hero {
         display: none;
     }
