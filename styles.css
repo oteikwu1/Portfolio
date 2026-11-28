@@ -107,13 +107,16 @@ body {
     line-height: 1.4;
 }
 
-.tools-section {
+.portfolio-section {
     background-color: var(--neutral-color);
+    padding: 60px 0;
 }
 
 .email-title {
     text-align: center;
     font-family: var(--title-font);
+    margin-top: 16px;
+    font-size: 1.6rem;
 }
 
 .tools-section-text {
@@ -300,18 +303,59 @@ body {
     background-color: var(--contact-bg-color);
 }
 
+.contact-title {
+    text-align: center;
+    font-size: 3rem;
+    color: var(--nav-bg-color);
+    font-family: var(--heading-font);
+    margin-bottom: 20px;
+}
+
 .form-container {
     background-color: var(--neutral-color);
     margin: 0 auto;
-    width: fit-content;
+    width: 100%;
+    max-width: 400px;
     padding: 20px;
     border-radius: 8px;
 }
 
 label {
     display: block;
+    font-family: var(--title-font);
+    margin: 8px 0;
+    font-size: 1rem;
+}
+
+input {
+    padding: 10px 8px;
+    border-radius: 8px;
+    max-width: 360px;
+    width: 100%;
 }
 
 .text-area {
     display: block;
+}
+
+#message {
+    max-width: 360px;
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.btn-container {
+    margin: 16px 0;
+}
+
+.form-btn {
+    background-color: var(--btn-color);
+    color: var(--neutral-color);
+    font-family: var(--title-font);
+    font-size: 1rem;
+    border: none;
+    padding: 12px 32px;
+    cursor: pointer;
+    border-radius: 8px;
 }

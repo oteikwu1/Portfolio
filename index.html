@@ -35,11 +35,11 @@
     </h1>
     
        <p class="hero-sub-title">
-        Web Developer  email template designer
-         & <br> developer
+        Web Developer | Email Template Designer
+         & <br> Developer
         </p>
        <div class="hero-btn-container">
-        <button class="work-btn btn">
+        <button type="submit" class="work-btn btn">
             view my work
         </button>
         <button class="btn learn-more">
@@ -57,24 +57,19 @@
         </div>
         <div class="about-section-content">
             <h2>About Me</h2>
-            <p >I'm Godfrey, a Wen Developer | HTML Email Designer & Developer.</p>
+            <p >I'm Godfrey, a Web Developer | HTML Email Designer & Developer.</p>
             <p>My work combines design implementation with technical email development, focusing on table-based layouts, inline CSS,
             responsive techniques and email client compatibility.
             
             I enjoy solving the challenges that make email development different from traditional web development, especially
-            rendering inconsistencies, Outlook compatibility and responsive behaviour.
-            
-            I'm continuously expanding my knowledge of email marketing platforms and interactive email technologies, including
-            Klaviyo and AMP for Email.
-            
-            I'm open to collaborating with email marketing agencies, ecommerce brands and remote teams looking for dependable email
+            rendering inconsistencies, Outlook compatibility and responsive behavior.
             development support.</p>
         </div>
         </div>
     </section>
     
-    <!-- Tools Section -->
-    <section class="tools-section" id="Tools">
+    
+    <section class="portfolio-section" id="Tools">
         <h3 class="tools-section-text">Portfolio</h3>
         <p class="email-title">HTML Email</p>
     <div id="projects-grid" class="projects-grid"></div>
@@ -109,7 +104,7 @@
     </section>
 
     <section class="contact-us">
-        <h2>Contact Us</h2>
+        <h2 class="contact-title">Contact Us</h2>
         <div class="form-container">
             <p>Your can chat us on <a href="">WhatSapp</a></p>
         <form action="" method="post">
@@ -133,12 +128,18 @@
             
             >
         <label for="message">Message</label>
-        <textarea id="message" name="message" required></textarea>
+        <textarea id="message" name="message" 
+        rows="6"
+        required
+        placeholder="type message here..."
+        ></textarea>
 
         <div class="h-captcha" data-captcha="true"></div>
 
             <div class="btn-container">
-                <button type="submit">Submit</button>
+                <button type="submit" class="form-btn">
+                    Submit
+                </button>
             </div>
         </form>
      
