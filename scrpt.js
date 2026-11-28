@@ -1,41 +1,106 @@
- const themeIcon = document.getElementById('theme-icon');
- const openMenu = document.getElementById('open-menu');
- const mobilePanel = document.getElementById('mobile-panel');
- const closeMenu = document.getElementById('close-menu');
- const nameInput = document.getElementById('name-input');
- const emailInput = document.getElementById('email-input');
- const projectType = document.getElementById('project-type');
- const textArea = document.querySelector('.text-area');
- const submitButton = document.querySelector('.custom-button');
+const projects = [
+  {
+    title: 'Grammarly Email Template',
+    label: 'Grammarly',
+    img: '/assets/Grammarly 2.png',
+    tech: 'HTML5, Inline CSS, Responsive Design',
+    description: 'Responsive email layout tested across major email clients.',
+    live: 'https://your-live-link.com',
+    repo: 'https://github.com/yourusername/grammarly-project',
+  },
+  {
+    title: 'Project Two',
+    label: 'Project Two',
+    img: '/assets/project-2.png',
+    tech: 'HTML, CSS, JavaScript',
+    description: 'Short summary of what this project solves and built.',
+    live: 'https://project-two.example.com',
+    repo: 'https://github.com/yourusername/project-two',
+  },
+  {
+    title: 'Project Two',
+    label: 'Project Two',
+    img: '/assets/project-2.png',
+    tech: 'HTML, CSS, JavaScript',
+    description: 'Short summary of what this project solves and built.',
+    live: 'https://project-two.example.com',
+    repo: 'https://github.com/yourusername/project-two',
+  },
+  {
+    title: 'Project Two',
+    label: 'Project Two',
+    img: '/assets/project-2.png',
+    tech: 'HTML, CSS, JavaScript',
+    description: 'Short summary of what this project solves and built.',
+    live: 'https://project-two.example.com',
+    repo: 'https://github.com/yourusername/project-two',
+  },
+  {
+    title: 'Project Two',
+    label: 'Project Two',
+    img: '/assets/project-2.png',
+    tech: 'HTML, CSS, JavaScript',
+    description: 'Short summary of what this project solves and built.',
+    live: 'https://project-two.example.com',
+    repo: 'https://github.com/yourusername/project-two',
+  },
+];
 
-function toggleTheme() {
-    const body = document.body;
+const grid = document.getElementById('projects-grid');
+const modal = document.getElementById('project-modal');
+const closeModalBtn = document.getElementById('close-modal');
 
-    body.classList.toggle("dark-mode");
+const modalImg = document.getElementById('modal-img');
+const modalTitle = document.getElementById('modal-title');
+const modalTech = document.getElementById('modal-tech');
+const modalDesc = document.getElementById('modal-description');
+const modalLive = document.getElementById('modal-live');
+const modalRepo = document.getElementById('modal-repo');
 
-    const isDarKMode = document.querySelector('.dark-mode')
-
-    const themeIcon = document.querySelector('.dark-theme');
-
-    if(isDarKMode) {
-      themeIcon.src = './assets/light.png'
-    }else {
-       themeIcon.src = './assets/dark.png';
-    }
-   
+function openProjectModal(project) {
+  modalImg.src = project.img;
+  modalImg.alt = `${project.title} preview`;
+  modalTitle.textContent = project.title;
+  modalTech.textContent = `Built with: ${project.tech}`;
+  modalDesc.textContent = project.description;
+  modalLive.href = project.live;
+  modalRepo.href = project.repo;
+  modal.showModal();
 }
 
-themeIcon.addEventListener("click", toggleTheme);
+projects.forEach((project) => {
+  const card = document.createElement('div');
+  card.className = 'email-img';
+  card.tabIndex = 0;
 
-openMenu.addEventListener("click", () => {
-  mobilePanel.classList.add('active')
+  const img = document.createElement('img');
+  img.src = project.img;
+  img.alt = project.label;
+
+  const label = document.createElement('p');
+  label.textContent = project.label;
+
+  const viewBtn = document.createElement('button');
+  viewBtn.type = 'button';
+  viewBtn.className = 'view-btn';
+  viewBtn.textContent = 'View';
+
+  card.append(img, label, viewBtn);
+  card.addEventListener('click', () => openProjectModal(project));
+  card.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openProjectModal(project);
+    }
+  });
+
+  grid.appendChild(card);
 });
 
-closeMenu.addEventListener('click', () => {
-  mobilePanel.classList.remove('active')
-})
+closeModalBtn.addEventListener('click', () => modal.close());
 
-
-
-
-
+modal.addEventListener('click', (event) => {
+  if (event.target === modal) {
+    modal.close();
+  }
+});

@@ -77,47 +77,30 @@
     <section class="tools-section" id="Tools">
         <h3 class="tools-section-text">Portfolio</h3>
         <p class="email-title">HTML Email</p>
-        <div class="email-container">
-            <div class="email">
-                <div class="email-img">
-                    <a href="">
-                        <img src="/assets/Grammarly 2.png" alt="">
-                    </a>
-                    <a href="" class="view-btn">View</a>
-                    <p class="project-title">
-                        Grammarly Redesign
-                    </p>
-                </div>
-            </div>
-            <div class="email">
-                <div class="email-img">
-                    <img src="/assets/Grammarly.png" alt="">
-                    <p>Grammarly</p>
-                </div>
-            </div>
-            <div class="email">
-                <div class="email-img">
-                    <img src="/assets/Grammarly.png" alt="" >
-                    <p>Grammarly</p>
-                </div>
-            </div>
-            <div class="email">
-                <div class="email-img">
-                    <img src="/assets/Grammarly.png" alt="">
-                    <p>Grammarly</p>
-                </div>
-            </div>
-            <div class="email">
-                <div class="email-img">
-                    <img src="/assets/Grammarly.png" alt="">
-                    <p>Grammarly</p>
-                </div>
+    <div id="projects-grid" class="projects-grid"></div>
+    
+    <dialog id="project-modal" class="modal">
+        <div class="modal-content">
+            <button type="button" id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+    
+            <h2 id="modal-title"></h2>
+            <p id="modal-tech" class="modal-tech"></p>
+            <p id="modal-description"></p>
+
+            <img id="modal-img" src="" alt="" class="modal-img">
+    
+            <div class="modal-links">
+                <button class="btn-primary">
+                    <a id="modal-live" href="#" target="_blank" rel="noopener noreferrer">
+                        Live Demo</a>
+                </button>
+                <button>
+                    <a id="modal-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary">Source Code</a>
+                </button>
             </div>
         </div>
-    
+    </dialog>
     </section>
-    
-  
     
     <script src="scrpt.js"></script>
 </body>
