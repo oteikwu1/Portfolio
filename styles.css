@@ -9,6 +9,7 @@
     --neutral-color: #ffffff;
     --heading-font: 'poppins', sans-serif;
     --title-font: 'Open Sans', sans-serif;
+    --text-color: #3a3a3a;
 }
 
 .desktop-nav {
@@ -72,7 +73,107 @@
 .about-section-container {
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: top;
     gap: 60px;
-    margin: 60px 0;
+    margin: 60px 80px;
 }
+
+.about-section-content h2 {
+    font-family: var(--heading-font);
+    color: var(--nav-bg-color);
+    margin-bottom: 16px;
+}
+
+.about-section-content p {
+    font-family: var(--title-font);
+}
+
+.about-section-content >p:first-of-type {
+    font-family: var(--title-font);
+    margin: 8px 0;
+    font-size: 1.2rem;
+}
+
+.about-section-container p + p {
+    line-height: 1.4;
+}
+
+.tools-section {
+    background-color: var(--neutral-color);
+}
+
+.email-title {
+    text-align: center;
+    font-family: var(--title-font);
+}
+
+.tools-section-text {
+    text-align: center;
+    font-family: var(--heading-font);
+    font-size: 3rem;
+}
+
+.email-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    justify-items: center;
+    margin: 20px 80px;
+}
+
+.email-img {
+    border: 1px solid var(--text-color);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.email-img img {
+    width: 100%;
+}
+
+.email-img {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+.email-img img,
+.email-img p {
+    transition: opacity 0.3s ease;
+}
+
+
+.email-img:hover img,
+.email-img:hover p {
+    opacity: 0.3;
+}
+
+.view-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    background-color: #000;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.email-img:hover .view-btn {
+    opacity: 1;
+}
+
+.project-title {
+    font-family: var(--title-font);
+    color: var(--text-color);
+    font-size: 1rem;
+    margin: 10px auto;
+}
+
