@@ -9,27 +9,27 @@ const projects = [
     repo: 'https://github.com/yourusername/grammarly-project',
   },
   {
-    title: 'Project Two',
-    label: 'Project Two',
-    img: '/assets/project-2.png',
+    title: 'E-commerce Amp Email',
+    label: 'Amp Email',
+    img: '/assets/Amp (1).png',
+    tech: 'HTML, CSS, AmpScript',
+    description: 'Short summary of what this project solves and built.',
+    live: 'https://project-two.example.com',
+    repo: 'https://github.com/yourusername/project-two',
+  },
+  {
+    title: 'E-commerce promotional Email',
+    label: 'Promotional Email',
+    img: '/assets/E-coomerce.png',
     tech: 'HTML, CSS, JavaScript',
     description: 'Short summary of what this project solves and built.',
     live: 'https://project-two.example.com',
     repo: 'https://github.com/yourusername/project-two',
   },
   {
-    title: 'Project Two',
-    label: 'Project Two',
-    img: '/assets/project-2.png',
-    tech: 'HTML, CSS, JavaScript',
-    description: 'Short summary of what this project solves and built.',
-    live: 'https://project-two.example.com',
-    repo: 'https://github.com/yourusername/project-two',
-  },
-  {
-    title: 'Project Two',
-    label: 'Project Two',
-    img: '/assets/project-2.png',
+    title: 'Order Confirmation Email',
+    label: 'Order Confirmation',
+    img: '/assets/order-confirmation.png',
     tech: 'HTML, CSS, JavaScript',
     description: 'Short summary of what this project solves and built.',
     live: 'https://project-two.example.com',
@@ -56,6 +56,7 @@ const modalTech = document.getElementById('modal-tech');
 const modalDesc = document.getElementById('modal-description');
 const modalLive = document.getElementById('modal-live');
 const modalRepo = document.getElementById('modal-repo');
+const modalLabel = document.getElementById('modal-label');
 
 function openProjectModal(project) {
   modalImg.src = project.img;
