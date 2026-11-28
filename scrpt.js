@@ -58,6 +58,10 @@ const modalLive = document.getElementById('modal-live');
 const modalRepo = document.getElementById('modal-repo');
 const modalLabel = document.getElementById('modal-label');
 
+const label = document.createElement('p');
+label.className = 'card-label';
+
+
 function openProjectModal(project) {
   modalImg.src = project.img;
   modalImg.alt = `${project.title} preview`;

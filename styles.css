@@ -12,6 +12,13 @@
     --text-color: #3a3a3a;
     --btn-color: #0088FF;
     --secondary-btn: #08213A;
+    --contact-bg-color: #f5f5f5;
+}
+
+body {
+    max-width: 1440px;
+    width: 100%;
+    background-color: var(--contact-bg-color);
 }
 
 .desktop-nav {
@@ -187,9 +194,6 @@
     background-color: #000;
 }
 
-.modal-label {
-    color: ;
-}
 
 .project-title {
     font-family: var(--title-font);
@@ -291,3 +295,23 @@
     background-color: var(--secondary-btn);
 }
 
+.contact-us {
+    padding: 60px 0;
+    background-color: var(--contact-bg-color);
+}
+
+.form-container {
+    background-color: var(--neutral-color);
+    margin: 0 auto;
+    width: fit-content;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+}
+
+.text-area {
+    display: block;
+}

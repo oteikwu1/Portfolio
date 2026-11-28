@@ -90,7 +90,7 @@
             <p id="modal-description" class="modal-description"></p>
 
             <img id="modal-img" src="" alt="" class="modal-img">
-            <!-- <p id="modal-label" class="modal-label"></p> -->
+            <p id="modal-label" class="modal-label"></p>
             <div class="modal-links">
                 <button class="btn-primary">
                     <a id="modal-live" href="#" target="_blank" rel="noopener noreferrer">
@@ -107,6 +107,47 @@
         </div>
     </dialog>
     </section>
+
+    <section class="contact-us">
+        <h2>Contact Us</h2>
+        <div class="form-container">
+            <p>Your can chat us on <a href="">WhatSapp</a></p>
+        <form action="" method="post">
+            <label for="name" id="name">Enter Name</label>
+            <input type="text" 
+            id="name"
+             placeholder="John Doe"
+             required
+             autocomplete="off"
+             >
+
+             <label for="email" id="email">
+                Enter Email
+            </label>
+            <input type="email" 
+                    placeholder="johndoe@emaple.com"
+                    id="email"
+            >
+            <label for="subject">Enter Subject</label>
+            <input type="text" id="subjec"
+            
+            >
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <div class="h-captcha" data-captcha="true"></div>
+
+            <div class="btn-container">
+                <button type="submit">Submit</button>
+            </div>
+        </form>
+     
+        </div>
+    </section>
+
+    <footer>
+        
+    </footer>
     
     <script src="scrpt.js"></script>
 </body>
