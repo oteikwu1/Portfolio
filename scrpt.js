@@ -109,3 +109,45 @@ modal.addEventListener('click', (event) => {
     modal.close();
   }
 });
+
+
+const text = 'oteikwu godfrey';
+
+const letterDelay = 110;
+const pauseDuration = 2000;
+
+const container = document.getElementById('name-display');
+
+function runLoop() {
+  container.innerHTML = '';
+
+  const spans = [...text].map((char) => {
+    const span = document.createElement('span');
+
+    span.textContent = char;
+    span.className = 'char';
+
+    container.appendChild(span);
+
+    return span;
+  });
+
+  spans.forEach((span, index) => {
+    setTimeout(() => {
+      span.classList.add('visible');
+    }, index * letterDelay);
+  });
+
+  const revealDuration = spans.length * letterDelay + 300;
+
+  setTimeout(() => {
+    spans.forEach((span) => {
+      span.classList.remove('visible');
+    });
+
+    setTimeout(runLoop, 550);
+  }, revealDuration + pauseDuration);
+}
+
+runLoop();
+
