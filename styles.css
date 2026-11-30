@@ -320,6 +320,21 @@ body {
     border-radius: 8px;
 }
 
+.form-link {
+    font-family: var(--title-font);
+    font-size: 1rem;
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+.form-link a {
+    color: var(--btn-color);
+    text-decoration: dashed;
+    font-size: 1rem;
+    display: inline-block;
+    vertical-align: middle;
+}
+
 label {
     display: block;
     font-family: var(--title-font);
@@ -328,10 +343,24 @@ label {
 }
 
 input {
-    padding: 10px 8px;
-    border-radius: 8px;
+    padding: 12px 8px;
+    border-radius: 6px;
     max-width: 360px;
     width: 100%;
+   border: none;
+   border: 2px solid var(--text-color);
+   &:focus {
+        outline: 2px solid var(--btn-color);
+        border: none;
+        /* outline-offset: 2px;  */
+        box-shadow: 0 0 0 3px rgba(#7276e1, green, blue, 0.2);
+        border-radius: 6px;
+   }
+}
+
+input[type="text"],
+input[type="email"]{
+    margin-bottom: 10px;
 }
 
 .text-area {
@@ -342,7 +371,9 @@ input {
     max-width: 360px;
     width: 100%;
     padding: 16px;
+    font-size: 1rem;
     border-radius: 8px;
+    border: 2px solid var(--text-color);
 }
 
 .btn-container {
@@ -358,4 +389,34 @@ input {
     padding: 12px 32px;
     cursor: pointer;
     border-radius: 8px;
+}
+
+@media screen and (min-width: 373px) {
+    .desktop-nav {
+        display: none;
+    }
+
+    .hero-title {
+        font-size: 2.4rem;
+    }
+
+    .hero-sub-title {
+        font-size: 1.6rem;
+        margin: 20px 0;
+    }
+
+    .hero-sub-title br {
+        display: none;
+    }
+
+    .about-section-container {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(1, minmax(200px, 1fr));
+        gap: 24px;
+        margin: 20px;
+    }
 }
