@@ -14,7 +14,7 @@ const projects = [
     img: '/assets/Amp (1).png',
     tech: 'Table-based HTML, Inline CSS, AmpScript',
     description: 'Short summary of what this project solves and built.',
-    live: 'https://oteikwu1.github.io/amp-email/',
+    live: 'https://oteikwu1.github.io/amp-email/amp.html',
     repo: 'https://github.com/oteikwu1/amp-email',
   },
   {
