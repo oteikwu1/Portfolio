@@ -416,6 +416,10 @@ input:focus,
     box-shadow: 0 0 0 3px rgba(0, 136, 255, 0.2);
 }
 
+.h-captcha {
+    margin: 12px 0;
+}
+
 .btn-container {
     margin-top: 16px;
 }
