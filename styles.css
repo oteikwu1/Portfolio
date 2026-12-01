@@ -120,8 +120,9 @@ html {
     text-transform: capitalize;
 }
 
-.btns a {
+.btn a {
     text-decoration: none;
+    color: var(--neutral-color);
 }
 
 .about-section-container {
@@ -327,6 +328,7 @@ html {
 
 .btn-primary a {
     color: var(--neutral-color);
+    text-decoration: none;
 }
 
 .btn-secondary {
@@ -336,6 +338,7 @@ html {
 
 .btn-secondary a {
     color: var(--nav-bg-color);
+    text-decoration: none;
 }
 
 .rendering-btn {
@@ -345,6 +348,7 @@ html {
 
 .rendering-btn a {
     color: var(--neutral-color);
+    text-decoration: none;
 }
 
 .contact-us {
