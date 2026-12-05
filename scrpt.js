@@ -1,3 +1,41 @@
+document.addEventListener('DOMContentLoaded', () => {
+  const sections = document.querySelectorAll('section');
+  const navLinks = document.querySelectorAll('.nav-link-container a');
+
+  const setActiveLink = (id) => {
+    navLinks.forEach((link) => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${id}`) {
+        link.classList.add('active');
+      }
+    });
+  };
+
+
+  const observerOptions = {
+    root: null,
+    rootMargin: '-30% 0px -30% 0px',
+    threshold: 0,
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        setActiveLink(entry.target.id);
+      }
+    });
+  }, observerOptions);
+
+  sections.forEach((section) => observer.observe(section));
+
+  navLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      const targetId = link.getAttribute('href').substring(1);
+      setActiveLink(targetId);
+    });
+  });
+});
+
 const projects = [
   {
     title: 'Grammarly Email Template',
@@ -62,7 +100,6 @@ const modalLabel = document.getElementById('modal-label');
 const label = document.createElement('p');
 label.className = 'card-label';
 
-
 function openProjectModal(project) {
   modalImg.src = project.img;
   modalImg.alt = `${project.title} preview`;
@@ -111,7 +148,6 @@ modal.addEventListener('click', (event) => {
   }
 });
 
-
 const text = 'oteikwu godfrey';
 
 const letterDelay = 110;
@@ -151,4 +187,3 @@ function runLoop() {
 }
 
 runLoop();
-

@@ -36,6 +36,11 @@ html {
     align-items: center;
     padding: 20px clamp(20px, 5vw, 80px);
     background-color: var(--nav-bg-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
 }
 
 .logo {
@@ -60,6 +65,11 @@ html {
         color: var(--neutral-color);
         font-weight: 600;
     }
+}
+
+.nav-link-container a.active {
+    color: var(--neutral-color);
+    font-weight: 600;
 }
 
 .hero-section {
