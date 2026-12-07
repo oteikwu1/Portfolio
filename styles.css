@@ -135,6 +135,22 @@ html {
     color: var(--neutral-color);
 }
 
+.live-demo {
+    color: var(--neutral-color);
+    border: none;
+}
+
+.source-code {
+    color: var(--text-color);
+    border: none;
+}
+
+.rendering-btn {
+    color: var(--neutral-color);
+    border: none;
+    background-color: var(--btn-color);
+}
+
 .about-section-container {
     display: flex;
     justify-content: center;
