@@ -6,17 +6,329 @@
     box-sizing: border-box;
 }
 
+:root {
+    --nav-bg-color: #060606;
+    --neutral-color: #ffffff;
+    --heading-font: 'Poppins', sans-serif;
+    --title-font: 'Open Sans', sans-serif;
+    --text-color: #3a3a3a;
+    --btn-color: #0088FF;
+    --secondary-btn: #08213A;
+    --contact-bg-color: #f5f5f5;
+    --nav-link-color: #d9d9d9;
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: clip;
+    background-color: var(--contact-bg-color);
+    font-family: var(--title-font);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.main-container {
+    max-width: 800px;
+    width: calc(100% - 40px);
+    margin: 0 auto;
+    padding: 40px 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+    border: 1px solid #eeeeee;
+}
+
+.back-to-home {
+    font-family: var(--title-font);
+    color: var(--btn-color);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 60px 0;
+    text-align: center;
+}
+
+.heading {
+    text-align: center;
+    font-family: var(--title-font);
+    margin: 18px 0;
+    font-size: 3rem;
+}
+
+.project-description {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.project-description ul {
+    font-family: var(--title-font);
+    list-style: none;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.over-view {
+    font-family: var(--heading-font);
+    color: var(--text-color);
+    text-align: center;
+    margin-top: 26px;
+}
+
+.project-overview {
+    max-width: 600px;
+    margin: 12px auto;
+    padding: 0 16px;
+    font-family: var(--title-font);
+    text-align: center;
+    line-height: 1.4;
+    font-size: 1rem;
+}
+
 .image-container {
     display: flex;
     justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin: 20px 0;
 }
 
 .img1 img {
     width: 100%;
-    max-width: 100px;
+    max-width: 200px;
 }
 
 .img2 img {
     width: 100%;
-    max-width: 100px;
+    max-width: 400px;
+}
+
+.project-objectives {
+    max-width: 600px;
+    margin: 12px auto;
+    padding: 0 16px;
+    font-family: var(--title-font);
+    text-align: center;
+    line-height: 1.4;
+    font-size: 1rem;
+}
+
+.project-objectives ul {
+    font-family: var(--title-font);
+    list-style: disc;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.my-responsibilities {
+    max-width: 600px;
+    margin: 12px auto;
+    padding: 0 16px;
+    font-family: var(--title-font);
+    text-align: center;
+    line-height: 1.4;
+    font-size: 1rem;
+}
+
+.my-responsibilities ul {
+    font-family: var(--title-font);
+    list-style: disc;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.over-view1 {
+    max-width: 600px;
+    margin: 20px auto 8px;
+    padding: 0 16px;
+    font-family: var(--title-font);
+    text-align: center;
+    line-height: 1.4;
+    font-size: 1.2rem;
+    color: var(--text-color);
+}
+
+.tools-technologies ul {
+    font-family: var(--title-font);
+    list-style: disc;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.project-outcome {
+    max-width: 600px;
+    margin: 12px auto;
+    padding: 0 16px;
+    font-family: var(--title-font);
+    text-align: center;
+    line-height: 1.4;
+    font-size: 1rem;
+}
+
+.project-outcome ul {
+    font-family: var(--title-font);
+    list-style: disc;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+@media screen and (max-width: 1200px) {
+    .heading {
+        font-size: 2.7rem;
+    }
+
+    .image-container {
+        gap: 40px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .main-container {
+        max-width: 90%;
+        padding: 32px 24px;
+        margin: 0 auto;
+    }
+
+    .heading {
+        font-size: 2.3rem;
+        margin: 16px 0;
+    }
+
+    .project-description,
+    .project-overview,
+    .project-objectives,
+    .my-responsibilities,
+    .project-outcome {
+        max-width: 90%;
+    }
+
+    .image-container {
+        gap: 30px;
+        padding: 0 20px;
+    }
+
+    .img1 img {
+        max-width: 160px;
+    }
+
+    .img2 img {
+        max-width: 320px;
+    }
+
+    .over-view {
+        font-size: 1.4rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .main-container {
+        width: calc(100% - 24px);
+        max-width: 100%;
+        padding: 28px 16px;
+        margin: 0 auto;
+        border-radius: 10px;
+        box-shadow: 0 3px 16px rgba(0, 0, 0, 0.05);
+    }
+
+    .heading {
+        font-size: 1.8rem;
+        margin: 14px 0;
+    }
+
+    .project-description,
+    .project-overview,
+    .project-objectives,
+    .my-responsibilities,
+    .project-outcome {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+
+    .project-description ul,
+    .project-objectives ul,
+    .my-responsibilities ul,
+    .project-outcome ul {
+        font-size: 0.9rem;
+        line-height: 1.7;
+    }
+
+    .project-overview,
+    .project-objectives,
+    .my-responsibilities,
+    .project-outcome {
+        font-size: 0.9rem;
+    }
+
+    .image-container {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 16px;
+    }
+
+    .img1 img,
+    .img2 img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .img1,
+    .img2 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .over-view {
+        font-size: 1.2rem;
+        margin-top: 20px;
+    }
+
+    .over-view1 {
+        font-size: 1rem;
+        padding: 0 20px;
+    }
+
+    .tools-technologies ul {
+        font-size: 0.9rem;
+        padding: 0 20px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .main-container {
+        padding: 24px 12px;
+        margin: 12px auto;
+        border-radius: 8px;
+    }
+
+    .heading {
+        font-size: 1.55rem;
+    }
+
+    .project-description ul,
+    .project-objectives ul,
+    .my-responsibilities ul,
+    .project-outcome ul {
+        font-size: 0.85rem;
+    }
+
+    .image-container {
+        gap: 16px;
+    }
 }
