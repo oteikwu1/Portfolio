@@ -45,6 +45,7 @@ const projects = [
     description: 'Responsive email layout tested across major email clients.',
     live: 'https://oteikwu1.github.io/gramarly/',
     repo: 'https://github.com/oteikwu1/gramarly',
+    rendering: 'https://oteikwu1.github.io/gramarly/rendering.html',
   },
   {
     title: 'E-commerce Amp Email',
@@ -64,6 +65,7 @@ const projects = [
     description: 'Responsive email layout tested across major email clients.',
     live: 'https://oteikwu1.github.io/e-commerce-email/',
     repo: 'https://github.com/oteikwu1/e-commerce-email',
+    rendering: 'https://oteikwu1.github.io/e-commerce-email/rendering.html',
   },
   {
     title: 'Order Confirmation Email',
@@ -73,15 +75,17 @@ const projects = [
     description: 'Responsive email layout tested across major email clients.',
     live: 'https://oteikwu1.github.io/order-confirmation/',
     repo: ' https://oteikwu1.github.io/order-confirmation/',
+    rendering: 'https://oteikwu1.github.io/order-confirmation/rendering.html',
   },
   {
-    title: 'Project Two',
-    label: 'Project Two',
-    img: '/assets/project-2.png',
-    tech: 'Table-based HTML, Inline CSS',
+    title: 'E-commerce abandoned cart Email',
+    label: 'Abandoned Cart',
+    img: '/assets/abandone-cart-flow.png',
+    tech: 'Table-based HTML, Inline CSS & Klaviyo',
     description: 'Responsive email layout tested across major email clients.',
-    live: 'https://project-two.example.com',
-    repo: 'https://github.com/yourusername/project-two',
+    live: 'https://oteikwu1.github.io/abandoned-cart3/',
+    repo: 'https://github.com/oteikwu1/abandoned-cart3',
+    rendering: '/projects/abadone-cart.html',
   },
 ];
 
@@ -95,6 +99,7 @@ const modalTech = document.getElementById('modal-tech');
 const modalDesc = document.getElementById('modal-description');
 const modalLive = document.getElementById('modal-live');
 const modalRepo = document.getElementById('modal-repo');
+const renderingModal = document.getElementById('modal-rendering');
 const modalLabel = document.getElementById('modal-label');
 
 const label = document.createElement('p');
@@ -108,6 +113,7 @@ function openProjectModal(project) {
   modalDesc.textContent = project.description;
   modalLive.href = project.live;
   modalRepo.href = project.repo;
+  renderingModal.href = project.rendering
   modal.showModal();
 }
 
