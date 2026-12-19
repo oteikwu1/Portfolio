@@ -45,7 +45,7 @@ const projects = [
     description: 'Responsive email layout tested across major email clients.',
     live: 'https://oteikwu1.github.io/gramarly/',
     repo: 'https://github.com/oteikwu1/gramarly',
-    rendering: 'https://oteikwu1.github.io/gramarly/rendering.html',
+    rendering: '/projects/grammarly.html',
   },
   {
     title: 'E-commerce Amp Email',
