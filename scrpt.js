@@ -56,6 +56,7 @@ const projects = [
       'Responsive email layout tested on on AMP playground across major email clients.',
     live: 'https://oteikwu1.github.io/amp-email/amp.html',
     repo: 'https://github.com/oteikwu1/amp-email',
+    rendering: '/projects/amp.html',
   },
   {
     title: 'E-commerce promotional Email',
