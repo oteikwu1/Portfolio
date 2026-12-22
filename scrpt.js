@@ -66,7 +66,7 @@ const projects = [
     description: 'Responsive email layout tested across major email clients.',
     live: 'https://oteikwu1.github.io/e-commerce-email/',
     repo: 'https://github.com/oteikwu1/e-commerce-email',
-    rendering: 'https://oteikwu1.github.io/e-commerce-email/rendering.html',
+    rendering: '/projects/promotional.html',
   },
   {
     title: 'Order Confirmation Email',
