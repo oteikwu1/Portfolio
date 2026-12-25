@@ -103,7 +103,7 @@ html {
 
 .hero-sub-title {
     text-align: center;
-    font-size: clamp(1.15rem, 2.5vw, 2rem);
+    font-size: clamp(1.15rem, 2.5vw, 1.9rem);
     font-family: var(--title-font);
     margin: 16px auto;
     max-width: 720px;

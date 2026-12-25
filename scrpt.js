@@ -38,14 +38,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
 const projects = [
   {
-    title: 'Grammarly Email Template',
-    label: 'Grammarly',
-    img: '/assets/Grammarly 2.png',
+    title: 'Promotional E-commerce Email',
+    label: 'Promotional Email',
+    img: '/assets/promotional-email.png',
     tech: 'Table-based HTML, Inline CSS, Responsive Design',
     description: 'Responsive email layout tested across major email clients.',
-    live: 'https://oteikwu1.github.io/gramarly/',
-    repo: 'https://github.com/oteikwu1/gramarly',
-    rendering: '/projects/grammarly.html',
+    live: 'https://oteikwu1.github.io/purchase/',
+    repo: 'https://github.com/oteikwu1/purchase',
+    rendering: '/projects/purchase.html',
   },
   {
     title: 'E-commerce Amp Email',
