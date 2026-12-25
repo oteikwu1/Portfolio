@@ -61,3 +61,21 @@ html {
     width: 100%;
     max-width: 600px;
 }
+
+.outlook {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 40px 0;
+}
+
+.outlook-desktop {
+    width: 100%;
+    max-width: 600px;
+}
+
+.outlook-mobile {
+    max-width: 200px;
+    width: 100%;
+}
