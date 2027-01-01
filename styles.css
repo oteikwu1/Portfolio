@@ -35,7 +35,9 @@ html {
     justify-content: space-between;
     align-items: center;
     padding: 20px clamp(20px, 5vw, 80px);
-    background-color: var(--nav-bg-color);
+    background: #152331;
+        background: -webkit-linear-gradient(to right, #000000, #152331);
+        background: linear-gradient(to right, #000000, #152331);
     position: fixed;
     top: 0;
     left: 0;
@@ -73,7 +75,9 @@ html {
 }
 
 .hero-section {
-    background-color: var(--nav-bg-color);  
+    background: #152331;
+        background: -webkit-linear-gradient(to right, #000000, #152331);
+        background: linear-gradient(to right, #000000, #152331);
     color: var(--neutral-color);
     padding: clamp(48px, 8vw, 80px) 20px;
 }
